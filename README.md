@@ -2,8 +2,6 @@
 <tr> 
 <td width="550">
 <h1>About me</h1>
-
-- Studying in MAI at 3rd course of Fundamental computer science and information technology
 - i do not like bytes
 </td>
 <td>
